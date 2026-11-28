@@ -120,12 +120,19 @@
   setInterval(() => { clock.textContent = new Date().toISOString().slice(11, 19); }, 1000);
 
   /* ---------- GitHub repos: live fetch + static fallback ---------- */
+  const HIDDEN_REPOS = new Set([
+    'martinmeyer489',
+    'Databricks-Apply-Agent',
+    'databricks-lakebase-app',
+    'Minibus_meyer',
+    'IDACasestudy',
+  ]);
   const FALLBACK = [
-    { name: 'de-energy-live', desc: 'Real-time German electricity supply & demand — energy-charts, SMARD, MaStR register (~9.7M units).', lang: 'Python', stars: 0, url: 'https://github.com/martinmeyer489/de-energy-live', pushed: '2026-11-01' },
-    { name: 'Databricks-Apply-Agent', desc: 'AI job-exploration app on Databricks — LLM-enriched listings, map + grounded chat, Databricks App.', lang: 'Python', stars: 0, url: 'https://github.com/martinmeyer489/Databricks-Apply-Agent', pushed: '2026-09-10' },
-    { name: 'ted-agent', desc: 'Chat interface for searching EU tender opportunities (TED) — FastAPI + Agno + Next.js.', lang: 'TypeScript', stars: 0, url: 'https://github.com/martinmeyer489/ted-agent', pushed: '2026-05-10' },
+    { name: 'de-energy-live', desc: 'Real-time German & European electricity markets, TSO grid flows, and streaming 9.7M-unit MaStR SQLite engine.', lang: 'Python', stars: 0, url: 'https://github.com/martinmeyer489/de-energy-live', pushed: '2026-11-28' },
+    { name: 'berlin-gewerbe-map', desc: 'Geospatial commercial real-estate & Café lease decision engine — OGC WFS 2.0 zoning joins, Cloudflare D1 & Next.js 15.', lang: 'TypeScript', stars: 0, url: 'https://github.com/martinmeyer489/berlin-gewerbe-map', pushed: '2026-11-28' },
+    { name: 'MartinAgent', desc: 'Production multi-agent engineering harness: PreToolUse guard hooks, tree-sitter code graphs & zero-leakage secret store.', lang: 'Python', stars: 0, url: 'https://github.com/martinmeyer489/MartinAgent', pushed: '2026-11-28' },
+    { name: 'ted-agent', desc: 'Agentic search & SPARQL analysis workspace over EU public procurement tenders — FastAPI + Agno + Next.js 15.', lang: 'TypeScript', stars: 0, url: 'https://github.com/martinmeyer489/ted-agent', pushed: '2026-11-28' },
     { name: 'Vehicle_detection_tracking_YOLO', desc: 'Real-time vehicle detection & tracking — custom YOLOv4-tiny, centroid tracking, 25 FPS.', lang: 'Python', stars: 2, url: 'https://github.com/martinmeyer489/Vehicle_detection_tracking_YOLO', pushed: '2022-03-03' },
-    { name: 'IDACasestudy', desc: 'Data analysis & visualization with R — logistics delays, interactive Shiny app.', lang: 'R', stars: 0, url: 'https://github.com/martinmeyer489/IDACasestudy', pushed: '2022-02-28' },
   ];
 
   const grid = document.getElementById('repoGrid');
@@ -153,7 +160,7 @@
       clearTimeout(t);
       if (!res.ok) throw new Error(res.status);
       const data = await res.json();
-      const repos = data.filter(r => !r.fork).map(r => ({
+      const repos = data.filter(r => !r.fork && !HIDDEN_REPOS.has(r.name)).map(r => ({
         name: r.name,
         desc: r.description,
         lang: r.language,

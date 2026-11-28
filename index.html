@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Martin Meyer — Mission Control</title>
-<meta name="description" content="Martin Meyer — Berlin-based builder of data & AI systems, operator of a personal fleet of AI agents.">
+<meta name="description" content="Martin Meyer — Berlin-based AI Data Engineer & Forward Deployed Engineer building end-to-end data pipelines, geospatial decision engines, and governed multi-agent systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -49,8 +49,8 @@
     <div class="hero-id">
       <p class="hero-kicker">// OPERATOR PROFILE</p>
       <h1 class="hero-name">MARTIN&nbsp;MEYER</h1>
-      <p class="hero-tag">Berlin-based builder of <em>data &amp; AI systems</em> —<br>
-        commanding a small fleet of autonomous agents.</p>
+      <p class="hero-tag">Berlin-based <em>AI Data &amp; Forward Deployed Engineer</em> —<br>
+        shipping end-to-end pipelines, spatial decision engines &amp; governed agent fleets.</p>
       <p class="hero-emp mono">// day ops — data &amp; AI engineering @ DB&nbsp;Systel · Deutsche&nbsp;Bahn</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#fleet">Inspect the fleet</a>
@@ -185,12 +185,28 @@
       <div class="term-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="term-title">gewerbe.martin-agent.win</span></div>
       <div class="term-body">
         <h3>Berlin Gewerbe Map <span class="chip chip-live">LIVE</span></h3>
-        <p>Interactive map of Berlin commercial registers — scraped, enriched and geocoded business
-          data rendered as explorable layers. Built end-to-end by the agent fleet: data pipeline,
-          geo layers, static site, tunnel route.</p>
-        <p class="mono meta">python &middot; geojson layers &middot; static site</p>
+        <p>Commercial real-estate &amp; Café lease decision engine: joins Berlin listings, OpenStreetMap
+          footfall grids, and official Senate OGC WFS 2.0 zoning polygons (EPSG:25833 FNP &amp; B-Plan)
+          into a 5-pillar lease model backed by Cloudflare D1 and a Next.js 15 + shadcn/ui explorer.</p>
+        <p class="mono meta">python stdlib &middot; ogc wfs &middot; cloudflare d1 &middot; next.js 15</p>
         <div class="term-links">
           <a href="https://gewerbe.martin-agent.win" target="_blank" rel="noopener">launch &nearr;</a>
+          <a href="https://github.com/martinmeyer489/berlin-gewerbe-map" target="_blank" rel="noopener">repo &nearr;</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="term-card">
+      <div class="term-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="term-title">martinagent · toolkit</span></div>
+      <div class="term-body">
+        <h3>MartinAgent <span class="chip chip-live">TOOLKIT</span></h3>
+        <p>Production engineering harness for running four heterogeneous coding agents (Claude Code,
+          Antigravity, Devin, OpenCode) on one shared Linux host: deterministic <code>PreToolUse</code>
+          guard hooks, tree-sitter AST code graphs (<code>graphify</code>), zero-leakage secret execution,
+          and shared Chromium QA.</p>
+        <p class="mono meta">python hooks &middot; tree-sitter &middot; playwright &middot; docker</p>
+        <div class="term-links">
+          <a href="https://github.com/martinmeyer489/MartinAgent" target="_blank" rel="noopener">repo &nearr;</a>
         </div>
       </div>
     </article>
@@ -198,41 +214,13 @@
     <article class="term-card">
       <div class="term-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="term-title">ted-agent · github</span></div>
       <div class="term-body">
-        <h3>TED Agent <span class="chip">DEMO</span></h3>
-        <p>Natural-language search over EU public procurement (Tenders Electronic Daily). Chat with
-          an agent that queries the TED API, runs SPARQL, and reshapes a live results table as you
-          talk.</p>
-        <p class="mono meta">fastapi &middot; agno agents &middot; next.js 15 &middot; ollama</p>
+        <h3>TED Procurement Agent <span class="chip">AGENT</span></h3>
+        <p>Agentic search &amp; analysis workspace over EU public procurement (Tenders Electronic Daily).
+          Orchestrates TED API v3 expert search, EU SPARQL knowledge-graph queries, and notice parsers
+          over SSE to drive a live Next.js 15 + shadcn/ui tender table.</p>
+        <p class="mono meta">fastapi &middot; agno &middot; sparql &middot; next.js 15</p>
         <div class="term-links">
           <a href="https://github.com/martinmeyer489/ted-agent" target="_blank" rel="noopener">repo &nearr;</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="term-card">
-      <div class="term-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="term-title">apply-agent (databricks)</span></div>
-      <div class="term-body">
-        <h3>Databricks Apply-Agent <span class="chip">APP</span></h3>
-        <p>Job-exploration app on Databricks: thousands of German listings enriched by LLMs into a
-          medallion Delta pipeline, explorable on a clustered map plus a grounded chat assistant —
-          served as a Databricks App with Mosaic AI Vector Search.</p>
-        <p class="mono meta">databricks apps &middot; delta &middot; vector search &middot; gradio</p>
-        <div class="term-links">
-          <a href="https://github.com/martinmeyer489/Databricks-Apply-Agent" target="_blank" rel="noopener">repo &nearr;</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="term-card">
-      <div class="term-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="term-title">slotschmiede.martin-agent.win</span></div>
-      <div class="term-body">
-        <h3>SlotSchmiede <span class="chip chip-live">LIVE</span></h3>
-        <p>Handwerker auction platform — tradespeople bid on open job slots. Specced, built
-          and deployed by the agent fleet on the same tunnel-and-keepalive pattern as the
-          other subsites.</p>
-        <p class="mono meta">agents &middot; docker &middot; cloudflare tunnel</p>
-        <div class="term-links">
-          <a href="https://slotschmiede.martin-agent.win" target="_blank" rel="noopener">launch &nearr;</a>
         </div>
       </div>
     </article>
@@ -368,9 +356,6 @@
     </a>
     <a class="contact-card" href="https://gewerbe.martin-agent.win" target="_blank" rel="noopener">
       <span class="contact-key mono">SYSTEM</span><span class="contact-val">gewerbe.martin-agent.win &nearr;</span>
-    </a>
-    <a class="contact-card" href="https://slotschmiede.martin-agent.win" target="_blank" rel="noopener">
-      <span class="contact-key mono">SYSTEM</span><span class="contact-val">slotschmiede.martin-agent.win &nearr;</span>
     </a>
     <div class="contact-card">
       <span class="contact-key mono">BASE</span><span class="contact-val">Berlin, DE</span>
